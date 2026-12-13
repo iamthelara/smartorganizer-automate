@@ -1,0 +1,24 @@
+SMARTORGANIZER v3.7.0 — RELEASE VALIDATION
+=========================================
+Source file             : SmartOrganizer-v3_6_11-PRESET-TYPE-FIX-TEST.flo
+Release file            : SmartOrganizer-v3_7_0-FINAL.flo
+Original bytes          : 39825
+Release bytes           : 39825
+Native signature        : LAFl (PASS)
+Automate header version : 115 (PASS)
+Next block ID (header)  : 478 (PASS)
+Declared block count    : 477 (PASS)
+Expected SHA-256 markers: sha256sum / dupHashExit / NONHEX-FIRST64 (PASS)
+Expected managed folders: Settings and History strings (PASS)
+Binary identity         : PASS (exact byte comparison)
+Source SHA-256          : 8241f6856f576bbbe3fac03fe2cec5c1b380fae8d787d7596dd62292b6d20dd2
+Release SHA-256         : 8241f6856f576bbbe3fac03fe2cec5c1b380fae8d787d7596dd62292b6d20dd2
+
+IMPORTANT SCOPE:
+Header count is read from the native file, not inferred from file size.
+This is NOT a full graph parse. The number of connections (previously
+reported as 657) was NOT independently rechecked from this binary here.
+Native model validation/lint: NOT RUN (real parser unavailable).
+Android import/runtime: NOT RUN here (user previously reported success).
+Archive integrity: checked after ZIP creation.
+The release is a frozen byte-exact copy, not a newly patched flow.

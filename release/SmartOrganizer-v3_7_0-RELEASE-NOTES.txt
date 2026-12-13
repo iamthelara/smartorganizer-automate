@@ -1,0 +1,45 @@
+SMART FILE ORGANIZER — v3.7.0 FINAL RELEASE
+===========================================
+
+Source: User-tested SmartOrganizer-v3_6_11-PRESET-TYPE-FIX-TEST.flo
+Release file: SmartOrganizer-v3_7_0-FINAL.flo
+Release created: 2026-12-13
+
+IMPORTANT: The final .flo is a BYTE-FOR-BYTE IDENTICAL COPY of the user's
+working v3.6.11 .flo. There are NO functional changes, new blocks or
+changed connections in v3.7.0. Version 3.7.0 is the release label, not a
+new Android feature update. The internal Automate flow title (if embedded)
+was not rewritten.
+
+FEATURES RETAINED FROM THE TESTED BUILD
+  01  Organize files in the source folder
+  02  Move and organize using a chosen destination
+  03  Undo a previous sorting/duplicate session
+  04  View sorting history
+  05  Tools and safety
+  06  SHA-256 verified duplicate finder
+
+Settings: SmartOrganizer/Settings/01, /02, /06
+History : SmartOrganizer/History/01, /02, /06
+Prior history/presets should be preserved in place.
+
+INSTALL
+1. Keep the original v3.6.11 .flo as a backup.
+2. Extract this package and open/import SmartOrganizer-v3_7_0-FINAL.flo
+   using the Android Automate application.
+3. Keep a backup of your SmartOrganizer/Settings and SmartOrganizer/History
+   folders before changing or moving important files.
+
+VERIFICATION
+Native LAFl header recognized; format v115; next ID 478;
+477 declared top-level blocks; 39,825 bytes; SHA-256:
+8241f6856f576bbbe3fac03fe2cec5c1b380fae8d787d7596dd62292b6d20dd2
+
+The copy and archive are verified byte-identical. This environment does
+NOT have a functional native AutomateWebBuilder parser/linter. Earlier
+Windows and Android tests are user-reported; they are not repeated here.
+
+LIMITATIONS
+No fresh Android execution or exhaustive testing of interrupted moves,
+partial/corrupted journals, file-permission corner cases, or Undo of
+same-size modified files was performed here. Keep backups for important data.

@@ -1,0 +1,16 @@
+{
+  "release": "v3.7.0",
+  "release_date": "2026-12-13",
+  "source_file": "SmartOrganizer-v3_6_11-PRESET-TYPE-FIX-TEST.flo",
+  "release_file": "SmartOrganizer-v3_7_0-FINAL.flo",
+  "format": "Automate native LAFl",
+  "native_version": 115,
+  "next_block_id": 478,
+  "declared_block_count": 477,
+  "bytes": 39825,
+  "sha256": "8241f6856f576bbbe3fac03fe2cec5c1b380fae8d787d7596dd62292b6d20dd2",
+  "byte_identical_to_source": true,
+  "native_lint_reverified": false,
+  "runtime_reverified": false,
+  "description": "Unmodified user-tested v3.6.11 binary, relabeled as final release"
+}
