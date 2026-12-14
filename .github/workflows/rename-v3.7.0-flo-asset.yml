@@ -1,0 +1,22 @@
+name: Normalize legacy v3.7.0 FLO asset name
+on:
+  push:
+    paths:
+      - .github/workflows/rename-v3.7.0-flo-asset.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Rename legacy release asset without changing its contents
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          old="SmartOrganizer-v3_7_0-FINAL.flo"
+          new="SmartOrganizer-v3.7.0.flo"
+          id="$(gh api "repos/${{ github.repository }}/releases/tags/v3.7.0" --jq ".assets[] | select(.name == \"$old\" or .name == \"$new\") | .id" | head -n 1)"
+          test -n "$id"
+          gh api -X PATCH "repos/${{ github.repository }}/releases/assets/$id" -f name="$new" --jq '"Asset: \(.name), size: \(.size), ID: \(.id)"'
