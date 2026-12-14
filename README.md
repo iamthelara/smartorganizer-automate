@@ -1,5 +1,11 @@
 # SmartOrganizer — Android Automate Flow
 
+## Download from Automate Community
+
+**[Download SmartOrganizer v3 from the Automate Community](https://llamalab.com/automate/community/flows/54166)**
+
+Open this link on your Android device to download the flow through LlamaLab Automate. GitHub downloads are also available below.
+
 **Latest stable version (project-designated): v3.7.9 — 14 December 2026**
 
 SmartOrganizer is a native LlamaLab [Automate](https://llamalab.com/automate/) flow for organizing files, moving files, journaling/Undo, and SHA-256-verified duplicate detection. All project code and flows now live in this repository.
