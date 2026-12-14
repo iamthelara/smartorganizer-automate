@@ -1,0 +1,12 @@
+{
+  "project": "SmartOrganizer",
+  "version": "3.7.9",
+  "status": "stable (project-owner designation)",
+  "date": "2026-12-14",
+  "asset": "SmartOrganizer-v3.7.9.flo",
+  "bytes": 45775,
+  "sha256": "42fec78580c045cae13d2d2b3f050a872e6356a3099ce7cc6010552661fcfd63",
+  "git_blob_sha1": "5a3eea8b3276705150b929d2e867877aa7095c89",
+  "native_magic": "LAFl",
+  "android_runtime_regression_independently_verified": false
+}

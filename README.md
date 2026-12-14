@@ -1,32 +1,50 @@
 # SmartOrganizer — Android Automate Flow
 
-**Stable v3.7.0**, packaged from the user-tested v3.6.11 native Automate flow without modifying its bytes.
+**Latest stable version (project-designated): v3.7.9 — 14 December 2026**
 
-## Features
+SmartOrganizer is a native LlamaLab [Automate](https://llamalab.com/automate/) flow for organizing files, moving files, journaling/Undo, and SHA-256-verified duplicate detection. All project code and flows now live in this repository.
 
-1. Organize files in a selected source folder.
-2. Move and organize into a selected destination.
-3. Undo previous sorting or duplicate moves using journal records.
-4. View sorting and duplicate history.
-5. Tools and safety menu.
-6. Find SHA-256 verified duplicate copies.
+## Main menu
 
-Preset locations: `SmartOrganizer/Settings/01`, `/02`, `/06`. History journals: `SmartOrganizer/History/01`, `/02`, `/06`, with legacy folder support.
+1. **01 — Organize Files** — categorize files in a selected source folder.
+2. **02 — Move & Organize** — categorize files into a separately selected destination.
+3. **03 — Undo Previous Sorting** — attempt to reverse recorded moves.
+4. **04 — View Sorting History** — inspect previous operations.
+5. **05 — Find Duplicates** — size-candidate filtering and SHA-256 verification with move confirmation.
 
-## Installation
+## Highlights of v3.7.9
 
-Download [`release/SmartOrganizer-v3_7_0-FINAL.flo`](release/SmartOrganizer-v3_7_0-FINAL.flo) or the ZIP attached to GitHub Releases. Import the native `.flo` into Android [Automate](https://llamalab.com/automate/).
+- Default **50,000-file** limit in menus 01, 02 and 05, with manual adjustments only when exceeded.
+- Android progress notifications for scanning, organizing, hashing, and moving; percentages when totals are known.
+- Full-storage **Proceed with Caution** path with exclusion review. `Android` and `SmartOrganizer` are protected defaults.
+- Early full-root warnings for menus 01 and 02 before filename/destination configuration.
+- Descriptive Settings/History folders and renumbered duplicates menu (05).
 
-**Do not import** `development/experimental` as the recommended release — those are historical test versions.
+## Download
 
-## Provenance
+- [GitHub Releases](https://github.com/iamthelara/smartorganizer-automate/releases) — recommended versioned downloads.
+- [Latest native flow: SmartOrganizer-v3.7.9.flo](release/SmartOrganizer-v3.7.9.flo) — import this file into Automate.
+- [SHA-256 checksums](release/SmartOrganizer-v3.7.9-SHA256SUMS.txt)
+- [v3.7.9 release notes](release/SmartOrganizer-v3.7.9-RELEASE-NOTES.md)
 
-- v3.7.0 `.flo` SHA-256: `8241f6856f576bbbe3fac03fe2cec5c1b380fae8d787d7596dd62292b6d20dd2`.
-- Final binary is byte-identical to the v3.6.11 flow provided and tested by the user.
-- `CHANGELOG.md` documents the release. The separate `smartorganizer-flo-builder` repository has full development-stage history.
+**v3.7.9 SHA-256:** `42fec78580c045cae13d2d2b3f050a872e6356a3099ce7cc6010552661fcfd63`; file size: 45,775 bytes. Its Git object was verified against the exact file supplied by the project owner.
 
-## Safety
+## Versioning and source layout
 
-Start with disposable sample files. Preserve backups of important files and of `SmartOrganizer/Settings` and `SmartOrganizer/History`. Interrupted moves, corrupted Undo journals, same-size externally changed files, and all Android storage/permission edge cases have **not** been independently proven safe. A full new native lint and Android regression run was not performed in this public packaging step.
+- `release/` — named stable FLO binaries and release manifests.
+- `development/flows/` — previous experimental FLO binaries, where available; **do not use for important files**.
+- `source-archive/` — original SmartOrganizer patch scripts, historical launchers, documentation and builder-stage code, migrated byte-for-byte from the former development repository.
+- `CHANGELOG.md` — project changes.
+- `DEVELOPMENT-VERSIONS.md` — information about previous development builds.
 
-Public visibility does not automatically grant a software license; one must be chosen by the owner if redistribution/reuse permissions are desired.
+The separate **Automate Builder** repository is only for Windows compatibility tooling for the upstream parser. It does not host SmartOrganizer project files.
+
+## Safety and validation
+
+The v3.7.9 binary has been checked for the native `LAFl` signature, exact size, SHA-256 and Git object identity. **A new comprehensive Android runtime and cross-device regression run has not been independently verified.** Start with disposable files, keep backups, and test the root-storage warning, exclusions, preview, Undo and duplicate detection before processing important files.
+
+## Credits
+
+Native FLO tooling: [SMUsamaShah/AutomateWebBuilder](https://github.com/SMUsamaShah/AutomateWebBuilder). SmartOrganizer is an independent project and does not claim ownership of the upstream builder.
+
+Public source visibility does not automatically grant a reuse license.

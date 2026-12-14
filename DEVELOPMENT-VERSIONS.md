@@ -1,5 +1,9 @@
-# Archived development flows
+# Native flow versions
 
-- `development/experimental/SmartOrganizer-v3_6_1-NONBLOCKING-TEST.flo` — authentic native experimental v3.6.1 flow supplied during development. **Not recommended for installation.**
-- Intermediate v3.6.2–v3.6.11 binaries are not bundled here because complete native `.flo` files were not all provided. Their original scripts are maintained in the separate builder repository, but they cannot be represented as verified native release binaries.
-- v3.6.8 JSON model export is available in the builder repository for auditing and is **not** a native `.flo`.
+The files in `development/flows/` are **historical test builds**, not recommended for production use. The versions with available owner-supplied binaries may include v3.7.2, v3.7.5, v3.7.6, v3.7.7, v3.7.8. Other versions were source/patch stages only, so no importable FLO is claimed.
+
+**Latest stable selected by the project owner:** `release/SmartOrganizer-v3.7.9.flo`
+
+**Previous stable:** `release/SmartOrganizer-v3.7.0.flo`
+
+All FLO filenames use `SmartOrganizer-vX.Y.Z.flo`, without FINAL/TEST or feature text. Renaming does not change their internal Automate data. Consult `CHANGELOG.md` for known limits and current test status.
