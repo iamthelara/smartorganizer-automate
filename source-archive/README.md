@@ -14,7 +14,7 @@ Development source, historical patchers and final-release packager for the **Sma
 - `development/reference-exports/` — v3.6.8 JSON graph export (not a native `.flo`).
 - `release-builder/` — finalizer which validates and byte-copies a native v3.6.11 flow as v3.7.0.
 - `CHANGELOG.md` — version-specific successes, regressions, and known issues.
-- `BUILDER-DEPENDENCY.md` — exact external AutomateWebBuilder checkout and provenance.
+- `BUILDER-DEPENDENCY.md` — local native toolkit installation and provenance.
 - `SOURCE-MANIFEST.json` — inventories and hashes of packaged TypeScript files.
 
 ## Status
@@ -23,19 +23,20 @@ Development source, historical patchers and final-release packager for the **Sma
 
 See [BUILDING.md](BUILDING.md) before running any script. Historical stages are not a tested CI build chain.
 
-This package does **not** copy or redistribute the external AutomateWebBuilder source. See [BUILDER-DEPENDENCY.md](BUILDER-DEPENDENCY.md).
+The native codec is included in the separate [automate-builder](https://github.com/iamthelara/automate-builder) repository; no external checkout is required.
 
 Public visibility does not automatically grant a software license. A license can be chosen by the repository owner later.
 
 
 ## Credits & Acknowledgements
 
-Special thanks to **[SMUsamaShah](https://github.com/SMUsamaShah)** for developing [AutomateWebBuilder](https://github.com/SMUsamaShah/AutomateWebBuilder), the open-source project used to inspect, modify, validate, and generate native LlamaLab Automate `.flo` files.
+Original native toolchain credits and the MIT notice are preserved in the local toolkit's CREDITS.md and LICENSES directory.
 
-SmartOrganizer's development workflow, TypeScript patch scripts, and native flow validation rely on AutomateWebBuilder's parsing and serialization capabilities.
 
-SmartOrganizer is an independent project. All credit for the original AutomateWebBuilder belongs to its respective developer and contributors.
+SmartOrganizer's development workflow, TypeScript patch scripts, and native flow validation rely on automate-builder's parsing and serialization capabilities.
 
-**Original project:** https://github.com/SMUsamaShah/AutomateWebBuilder
+SmartOrganizer is an independent project. All credit for the original automate-builder belongs to its respective developer and contributors.
+
+**Original project:** https://github.com/iamthelara/automate-builder
 
 **License:** MIT — see the original repository for license terms.

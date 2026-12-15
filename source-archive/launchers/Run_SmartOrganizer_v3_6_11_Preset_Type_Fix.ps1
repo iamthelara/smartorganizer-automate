@@ -8,7 +8,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $desktop = Join-Path $env:USERPROFILE 'Desktop'
 if ([string]::IsNullOrWhiteSpace($Repository)) {
-  $Repository = Join-Path $desktop 'AutomateWebBuilder'
+  $Repository = Join-Path $desktop 'automate-builder'
 }
 if ([string]::IsNullOrWhiteSpace($InputFlow)) {
   foreach ($folder in @($desktop, $PSScriptRoot)) {
@@ -25,7 +25,7 @@ if ([string]::IsNullOrWhiteSpace($InputFlow) -or
 }
 $InputFlow = (Resolve-Path -LiteralPath $InputFlow).Path
 if (!(Test-Path -LiteralPath $Repository -PathType Container)) {
-  throw "AutomateWebBuilder is missing: $Repository"
+  throw "automate-builder is missing: $Repository"
 }
 $originalTS = Join-Path $PSScriptRoot 'SmartOrganizer_v3_6_11_Preset_Text_Type_Fix.ts'
 if (!(Test-Path -LiteralPath $originalTS -PathType Leaf)) {

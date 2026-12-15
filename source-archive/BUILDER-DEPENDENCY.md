@@ -1,14 +1,5 @@
-# AutomateWebBuilder — External Tooling Dependency
+# Local native FLO toolkit
 
-SmartOrganizer TypeScript development scripts depend on the third-party AutomateWebBuilder project:
+All development scripts use [iamthelara/automate-builder](https://github.com/iamthelara/automate-builder). Install it once using its README; it contains the native codec and block definitions. No separate upstream checkout is needed. The root folder is `automate-builder`, and the API remains under `src/flo/`.
 
-- Source: https://github.com/SMUsamaShah/AutomateWebBuilder
-- Recorded upstream commit from the user's development checkout: `140979dca519196a8d04ced7dfa206d123aeb81d`
-- Recorded local package version: `0.1.0`
-- Tools used: `node_modules/.bin/tsx.cmd`, `src/flo/model`, `expr`, `exprparse`, `blocks`, and `lint`.
-
-The upstream AutomateWebBuilder source is **not included** in this repository. Its licensing and supported versions must be checked independently before redistribution or modification.
-
-Do not run historical scripts against a different native parser version without reviewing `validateModel`, `toModel`, `fromModel`, and compatibility with native Automate `.flo` format v115.
-
-There were no tracked changes to the user's AutomateWebBuilder checkout in the supplied Git status. Only untracked project scripts were staged here.
+The native codec and schemas are derived from the pinned revision recorded in the toolkit's CREDITS.md and its retained MIT notice. Always verify byte-exact round trips and test generated flows on Android.

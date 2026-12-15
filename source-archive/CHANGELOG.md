@@ -29,7 +29,7 @@ This is a **development history**, not a claim that every intermediate version w
 
 - Added bounded hash failure reporting including exit code, stderr, and stdout.
 - Android diagnostics revealed `sha256sum` returned success and a digest, while the flow rejected the result.
-- Exported `development/reference-exports/*.json` is a readable AutomateWebBuilder JSON graph, **not** a native `.flo`.
+- Exported `development/reference-exports/*.json` is a readable automate-builder JSON graph, **not** a native `.flo`.
 
 ## v3.6.7 — Dictionary key lookup fix
 

@@ -39,7 +39,7 @@ Output:
   Desktop\SmartOrganizer-v3_6_3-PRESET-PROMPTS-TEST.flo
 
 Requires:
-  Desktop\AutomateWebBuilder (existing dependencies)
+  Desktop\automate-builder (existing dependencies)
   Desktop\SmartOrganizer-v3_6_2-IMMEDIATE-CHECKS-TEST.flo
 
 Instructions
@@ -56,7 +56,7 @@ Validation
 ----------
 The TypeScript was syntax-checked and its graph transformations exercised
 against a mocked 353-block/479-edge model, resulting in a reachable
-414-block/566-edge graph. The actual AutomateWebBuilder parser/linter and
+414-block/566-edge graph. The actual automate-builder parser/linter and
 Android execution are NOT available here and MUST be checked on your PC.
 
 The existing sorting, Undo and SHA-256 copy-collection implementations

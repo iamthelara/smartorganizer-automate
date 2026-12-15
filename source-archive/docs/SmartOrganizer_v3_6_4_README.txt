@@ -30,7 +30,7 @@ the numbered folder. Nothing is moved or deleted automatically.
 SETUP
 
 Requirements:
-  - Desktop/AutomateWebBuilder with its node_modules/tsx installed
+  - Desktop/automate-builder with its node_modules/tsx installed
   - Desktop/SmartOrganizer-v3_6_2-IMMEDIATE-CHECKS-TEST.flo
     This is the 353-block / 479-connection native flow.
     DO NOT use v3.6.3 as the input for this combined patch.
@@ -51,7 +51,7 @@ Safety and verification:
   * The source was syntax-transpiled and its routing tested against a
     simulated 353-block/479-edge graph (418 blocks, 571 edges; all
     reachable, no duplicate ports).
-  * The real AutomateWebBuilder checkout and Android UI must still be
+  * The real automate-builder checkout and Android UI must still be
     tested locally. Simulated tests are NOT a native-runtime guarantee.
   * Test with dummy files. CANCEL before actual file movement.
   * Existing v3.6.1, v3.6.2, v3.6.3 and JSON profiles are preserved.

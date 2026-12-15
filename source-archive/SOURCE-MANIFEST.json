@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-13",
-  "scope": "Public SmartOrganizer script archive, not upstream AutomateWebBuilder source",
+  "scope": "Historical archive checksum snapshot before local-toolkit migration; checksums describe the original files, not subsequent path-only edits.",
   "script_count": 37,
   "scripts": {
     "development/early-experiments/SmartOrganizer_Exclude_Immediate_Folders.ts": "2a584f3f537793b4263f8723d49d73cc91547ad6f1a97f2461d3dae8fc88e049",
@@ -49,5 +49,6 @@
     "SmartOrganizer_v3_6_3_Preset_Prompts.ts",
     "SmartOrganizer_v3_6_4_Mode_Presets.ts",
     "SmartOrganizer_Robust_And_Source_History_v2.ts"
-  ]
+  ],
+  "original_snapshot_commit": "61a8f93a1620be8ed55538124ab1174691db4f5b"
 }

@@ -8,7 +8,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 if ([string]::IsNullOrWhiteSpace($BuilderDirectory)) {
-  $BuilderDirectory = Join-Path $env:USERPROFILE 'Desktop\AutomateWebBuilder'
+  $BuilderDirectory = Join-Path $env:USERPROFILE 'Desktop\automate-builder'
 }
 if ([string]::IsNullOrWhiteSpace($InputFlow)) {
   $desktop = Join-Path $env:USERPROFILE 'Desktop'
@@ -24,14 +24,14 @@ if ([string]::IsNullOrWhiteSpace($InputFlow) -or !(Test-Path -LiteralPath $Input
   throw 'Cannot find v3.6.5 or v3.6.4 .flo. Put it on Desktop or use -InputFlow "C:\path\file.flo".'
 }
 if (!(Test-Path -LiteralPath $BuilderDirectory -PathType Container)) {
-  throw "AutomateWebBuilder is missing: $BuilderDirectory"
+  throw "automate-builder is missing: $BuilderDirectory"
 }
 $InputFlow = (Resolve-Path -LiteralPath $InputFlow).Path
 $sourceTS = Join-Path $PSScriptRoot 'SmartOrganizer_v3_6_6_History_Mode_Folders.ts'
 $builderTS = Join-Path $BuilderDirectory 'SmartOrganizer_v3_6_6_History_Mode_Folders.ts'
 $tsx = Join-Path $BuilderDirectory 'node_modules\.bin\tsx.cmd'
 if (!(Test-Path -LiteralPath $sourceTS -PathType Leaf)) { throw "TypeScript not found: $sourceTS" }
-if (!(Test-Path -LiteralPath $tsx -PathType Leaf)) { throw "AutomateWebBuilder tsx not found: $tsx" }
+if (!(Test-Path -LiteralPath $tsx -PathType Leaf)) { throw "automate-builder tsx not found: $tsx" }
 $output = Join-Path (Split-Path -Parent $InputFlow) 'SmartOrganizer-v3_6_6-HISTORY-MODE-FOLDERS-TEST.flo'
 if (Test-Path -LiteralPath $output) { throw "Refusing to overwrite existing file: $output" }
 $log = Join-Path (Split-Path -Parent $InputFlow) 'SmartOrganizer-v3_6_6-build-log.txt'

@@ -29,7 +29,7 @@ select one explicitly. Data is checked before applying it.
 
 BUILD
 Input: Desktop\SmartOrganizer-v3_6_4-MODE-PRESETS-TEST.flo
-Requires: Desktop\AutomateWebBuilder
+Requires: Desktop\automate-builder
 Output: Desktop\SmartOrganizer-v3_6_5-DIRECT-PRESETS-TEST.flo
 
 Extract this ZIP into any folder, type pwsh in that folder's Explorer
@@ -41,6 +41,6 @@ The build checks native version, block count, graph reachability and lint.
 TESTING
 This TypeScript passed syntax transpilation and a STRUCTURAL MOCK check:
 472 blocks, 649 edges, all reachable. The structural mock does not replace
-native AutomateWebBuilder validation, which runs when you execute the launcher.
+native automate-builder validation, which runs when you execute the launcher.
 The updated Android behavior has NOT been tested. Use a disposable folder and
 CANCEL at the final move preview. Do not sort important files yet.

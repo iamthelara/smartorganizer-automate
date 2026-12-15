@@ -7,7 +7,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 if ([string]::IsNullOrWhiteSpace($BuilderFolder)) {
-  $BuilderFolder = Join-Path $env:USERPROFILE 'Desktop\AutomateWebBuilder'
+  $BuilderFolder = Join-Path $env:USERPROFILE 'Desktop\automate-builder'
 }
 if ([string]::IsNullOrWhiteSpace($InputFlow)) {
   $candidates = @(
@@ -21,7 +21,7 @@ if ([string]::IsNullOrWhiteSpace($InputFlow) -or !(Test-Path -LiteralPath $Input
 }
 $InputFlow = (Resolve-Path -LiteralPath $InputFlow).Path
 if (!(Test-Path -LiteralPath $BuilderFolder -PathType Container)) {
-  throw "Missing AutomateWebBuilder folder: $BuilderFolder"
+  throw "Missing automate-builder folder: $BuilderFolder"
 }
 $sourceTs = Join-Path $PSScriptRoot 'SmartOrganizer_v3_6_5_Direct_Presets.ts'
 if (!(Test-Path -LiteralPath $sourceTs -PathType Leaf)) {

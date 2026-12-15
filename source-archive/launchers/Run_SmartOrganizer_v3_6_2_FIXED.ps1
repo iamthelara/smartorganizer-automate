@@ -9,7 +9,7 @@ param(
 $ErrorActionPreference = 'Stop'
 
 if ([string]::IsNullOrWhiteSpace($Repository)) {
-    $Repository = Join-Path $env:USERPROFILE 'Desktop\AutomateWebBuilder'
+    $Repository = Join-Path $env:USERPROFILE 'Desktop\automate-builder'
 }
 if ([string]::IsNullOrWhiteSpace($InputFlow)) {
     $candidates = @(
@@ -22,7 +22,7 @@ if ([string]::IsNullOrWhiteSpace($InputFlow) -or !(Test-Path -LiteralPath $Input
     throw 'Original SmartOrganizer-v3_6_1-NONBLOCKING-TEST.flo not found. Put it in THIS folder or on Desktop, or pass -InputFlow "C:\full\path\file.flo".'
 }
 if (!(Test-Path -LiteralPath $Repository -PathType Container)) {
-    throw "AutomateWebBuilder repository missing: $Repository"
+    throw "automate-builder repository missing: $Repository"
 }
 $source = Join-Path $PSScriptRoot 'SmartOrganizer_v3_6_2_ImmediateFileChecks_FIXED.ts'
 $target = Join-Path $Repository 'SmartOrganizer_v3_6_2_ImmediateFileChecks_FIXED.ts'

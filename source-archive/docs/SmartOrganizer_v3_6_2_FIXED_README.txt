@@ -20,7 +20,7 @@ INSTALL
 1. Extract this ZIP into your Desktop SmartOrganizer_v3_6_2_FIXED_PACKAGE
    folder. If asked, replace the two old .ts/.ps1 files.
 2. Keep your original SmartOrganizer-v3_6_1-NONBLOCKING-TEST.flo on Desktop
-   (or in this package folder). Keep Desktop\AutomateWebBuilder installed.
+   (or in this package folder). Keep Desktop\automate-builder installed.
 3. Open the extracted package folder in PowerShell 7.
 4. Run:
    pwsh -NoProfile -ExecutionPolicy Bypass -File ".\Run_SmartOrganizer_v3_6_2_FIXED.ps1"

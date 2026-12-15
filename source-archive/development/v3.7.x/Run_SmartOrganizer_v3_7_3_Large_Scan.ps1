@@ -9,10 +9,10 @@ param(
 $ErrorActionPreference = 'Stop'
 $desktop = Join-Path $env:USERPROFILE 'Desktop'
 if ([string]::IsNullOrWhiteSpace($Builder)) {
-    $Builder = Join-Path $desktop 'AutomateWebBuilder'
+    $Builder = Join-Path $desktop 'automate-builder'
 }
 if (!(Test-Path -LiteralPath $Builder -PathType Container)) {
-    throw "AutomateWebBuilder folder not found: $Builder"
+    throw "automate-builder folder not found: $Builder"
 }
 if ([string]::IsNullOrWhiteSpace($InputFlow)) {
     foreach ($place in @($PSScriptRoot, $desktop)) {
@@ -43,7 +43,7 @@ if (!(Test-Path -LiteralPath $typescript -PathType Leaf)) {
 }
 $tsx = Join-Path $Builder 'node_modules\.bin\tsx.cmd'
 if (!(Test-Path -LiteralPath $tsx -PathType Leaf)) {
-    throw "AutomateWebBuilder tsx.cmd missing: $tsx"
+    throw "automate-builder tsx.cmd missing: $tsx"
 }
 $dst = Join-Path $Builder 'SmartOrganizer_v3_7_3_Large_Scan_Renumber05_NamedFolders.ts'
 if (Test-Path -LiteralPath $dst -PathType Leaf) {

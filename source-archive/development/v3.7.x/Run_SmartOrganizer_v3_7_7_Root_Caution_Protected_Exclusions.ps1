@@ -5,9 +5,9 @@
 param([string]$InputFlow = '', [string]$Builder = '')
 $ErrorActionPreference = 'Stop'
 $desktop = [Environment]::GetFolderPath('Desktop')
-if ([string]::IsNullOrWhiteSpace($Builder)) { $Builder = Join-Path $desktop 'AutomateWebBuilder' }
+if ([string]::IsNullOrWhiteSpace($Builder)) { $Builder = Join-Path $desktop 'automate-builder' }
 if (!(Test-Path -LiteralPath (Join-Path $Builder '.git'))) {
-    throw "AutomateWebBuilder checkout missing: $Builder"
+    throw "automate-builder checkout missing: $Builder"
 }
 $tsx = Join-Path $Builder 'node_modules\tsx\dist\cli.mjs'
 if (!(Test-Path -LiteralPath $tsx -PathType Leaf)) {
@@ -71,7 +71,7 @@ const baseline=toModel(new Uint8Array(originalBytes));
 if(baseline.version!==115||baseline.blocks.length<489||baseline.connections.length<674)
  fail(`Expected v115 live-progress flow (at least 489 blocks, 674 edges), got v${baseline.version} / ${baseline.blocks.length} / ${baseline.connections.length}`);
 if(!originalBytes.equals(Buffer.from(fromModel(baseline))))
- fail('Native input did not round-trip byte-for-byte. Check your AutomateWebBuilder version.');
+ fail('Native input did not round-trip byte-for-byte. Check your automate-builder version.');
 const model=toModel(new Uint8Array(originalBytes));
 const by=new Map(model.blocks.map(b=>[b.id,b]));
 const oldEdges=new Map(baseline.connections.map(e=>[`${e.from}/${e.port}`,e.to]));
@@ -294,7 +294,7 @@ console.log('Root scanning PRUNES protected/excluded TOP-LEVEL trees before recu
 console.log('Test on disposable files. Do not move valuable files before Android verification.');
 
 '@
-# Embedded source stays beside AutomateWebBuilder src/flo for relative imports.
+# Embedded source stays beside automate-builder src/flo for relative imports.
 [System.IO.File]::WriteAllText($tsDest, $stage, [System.Text.UTF8Encoding]::new($false))
 Write-Host "SOURCE: $InputFlow" -ForegroundColor Cyan
 Write-Host "OUTPUT: $output" -ForegroundColor Cyan

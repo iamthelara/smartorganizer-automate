@@ -5,7 +5,7 @@ WHY THE PREVIOUS BUILD FAILED
 -----------------------------
 The SHA256 diagnostics builder added 3 blocks and 4 connections, then
 attempted to reverse the changes as a strict byte-for-byte proof.
-However, AutomateWebBuilder.createBlock() also increments the native
+However, automate-builder.createBlock() also increments the native
 nextId allocator and appends block IDs to the native top-level order.
 The old proof did not restore those two metadata fields before serializing.
 That makes the "Preservation proof failed" message a false alarm even
@@ -43,5 +43,5 @@ any actual duplicate moves until the hashing failure has been diagnosed.
 VERIFICATION STATUS
 -------------------
 TypeScript transpilation passed in this environment. The actual native
-AutomateWebBuilder build and Android runtime cannot be performed here.
+automate-builder build and Android runtime cannot be performed here.
 The strict byte-preservation proof remains enabled.

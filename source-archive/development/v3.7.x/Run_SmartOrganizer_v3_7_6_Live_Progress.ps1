@@ -6,11 +6,11 @@
 param([string]$InputFlow = '', [string]$Builder = '')
 $ErrorActionPreference = 'Stop'
 $desktop = [Environment]::GetFolderPath('Desktop')
-if ([string]::IsNullOrWhiteSpace($Builder)) { $Builder = Join-Path $desktop 'AutomateWebBuilder' }
+if ([string]::IsNullOrWhiteSpace($Builder)) { $Builder = Join-Path $desktop 'automate-builder' }
 if (!(Test-Path -LiteralPath $Builder -PathType Container)) { throw "Builder folder missing: $Builder" }
 $node = (Get-Command node -ErrorAction Stop).Source
 $tsx = Join-Path $Builder 'node_modules\tsx\dist\cli.mjs'
-if (!(Test-Path -LiteralPath $tsx -PathType Leaf)) { throw "Missing $tsx — install Node dependencies in AutomateWebBuilder" }
+if (!(Test-Path -LiteralPath $tsx -PathType Leaf)) { throw "Missing $tsx — install Node dependencies in automate-builder" }
 $input375 = Join-Path $desktop 'SmartOrganizer-v3_7_5-OVERFLOW-ONLY-LIMITS-TEST.flo'
 $input372 = Join-Path $desktop 'SmartOrganizer-v3_7_2-NUMBERED-NAMED-FOLDERS-TEST.flo'
 if ($InputFlow -ne '') {
@@ -77,7 +77,7 @@ if (before.version !== 115 || before.blocks.length !== 471 || before.connections
     `${before.blocks.length} blocks/${before.connections.length} edges.`);
 }
 if (!beforeBytes.equals(Buffer.from(fromModel(before)))) {
-  fail('Input flow is not byte-stable under native read/write with this AutomateWebBuilder installation.');
+  fail('Input flow is not byte-stable under native read/write with this automate-builder installation.');
 }
 const originalMap = new Map(before.blocks.map(b => [b.id,b]));
 const model = toModel(new Uint8Array(beforeBytes));
@@ -161,7 +161,7 @@ function numericPrompt(title:string, variable:string, x:number,y:number):Block {
   ];
   const matches=possible.filter(f=>{try{return fieldKind(1054,f)==='variable';}catch{return false;}});
   if(matches.length!==1)fail('Cannot identify Dialog input output variable field. Found: '+matches.join(', ')+
-    '. Run `npm run blocks -- --id 1054` in AutomateWebBuilder and inspect its output.');
+    '. Run `npm run blocks -- --id 1054` in automate-builder and inspect its output.');
   varField(b,matches[0],variable);
   // Plain text keyboard is intentional; the next decision validates
   // decimal digits before numeric conversion. No fixed regex length.

@@ -8,10 +8,10 @@ param(
 $ErrorActionPreference = 'Stop'
 $desktop = Join-Path $env:USERPROFILE 'Desktop'
 if ([string]::IsNullOrWhiteSpace($Builder)) {
-    $Builder = Join-Path $desktop 'AutomateWebBuilder'
+    $Builder = Join-Path $desktop 'automate-builder'
 }
 if (!(Test-Path -LiteralPath $Builder -PathType Container)) {
-    throw "AutomateWebBuilder directory not found: $Builder"
+    throw "automate-builder directory not found: $Builder"
 }
 $builder = (Resolve-Path -LiteralPath $Builder).Path
 
@@ -45,7 +45,7 @@ if (!(Test-Path -LiteralPath $tsSource -PathType Leaf)) { throw "Missing TypeScr
 $tsDest = Join-Path $builder 'SmartOrganizer_v3_6_7_Fix_Duplicate_Key_Lookups.ts'
 $tsxCmd = Join-Path $builder 'node_modules\.bin\tsx.cmd'
 if (!(Test-Path -LiteralPath $tsxCmd -PathType Leaf)) {
-    throw "Cannot locate tsx.cmd: $tsxCmd. Your AutomateWebBuilder dependencies must be installed first."
+    throw "Cannot locate tsx.cmd: $tsxCmd. Your automate-builder dependencies must be installed first."
 }
 $log = Join-Path (Split-Path -Parent $inputPath) 'SmartOrganizer-v3_6_7-build-log.txt'
 Copy-Item -LiteralPath $tsSource -Destination $tsDest -Force

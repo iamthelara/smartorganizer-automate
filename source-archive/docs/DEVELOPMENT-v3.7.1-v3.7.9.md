@@ -20,9 +20,9 @@
 - `development/v3.7.x/*.ps1`: matching self-contained PowerShell launchers, including the superseded and corrected v3.7.8 variants.
 - v3.7.1–v3.7.4 are documented milestones; their older source archives are **not yet committed to GitHub**. They are retained in the prepared local upload package.
 - Some historical launchers embed the corresponding TypeScript and others expect a specific file beside the launcher. Read the script comments before running.
-- Build inputs are native `.flo` files of the expected version; the builder repository does **not** redistribute the original AutomateWebBuilder source.
+- Build inputs are native .flo files of the expected version; the local toolkit includes the native codec.
 - `smartorganizer-automate` remains unchanged at stable v3.7.0.
 
 ## Credits
 
-Original native FLO toolchain: [SMUsamaShah/AutomateWebBuilder](https://github.com/SMUsamaShah/AutomateWebBuilder). SmartOrganizer is an independent project.
+Native FLO toolkit: [automate-builder](https://github.com/iamthelara/automate-builder). Original attribution is in its CREDITS.md.

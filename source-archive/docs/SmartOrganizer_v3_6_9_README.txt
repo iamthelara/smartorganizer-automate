@@ -18,7 +18,7 @@ No new blocks or edges. The original v3.6.8 graph and diagnostic
 messages remain. Expected output size is 477 blocks / 657 connections.
 
 Build requirements:
-  - Desktop\AutomateWebBuilder (your existing installed repository)
+  - Desktop\automate-builder (your existing installed repository)
   - Desktop\SmartOrganizer-v3_6_8-SHA256-DIAGNOSTICS-TEST.flo
   - PowerShell 7, local node_modules\.bin\tsx.cmd
 

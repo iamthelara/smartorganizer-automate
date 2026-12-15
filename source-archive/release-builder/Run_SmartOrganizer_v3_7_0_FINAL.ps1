@@ -8,10 +8,10 @@ param(
 $ErrorActionPreference = 'Stop'
 $desktop = Join-Path $env:USERPROFILE 'Desktop'
 if ([string]::IsNullOrWhiteSpace($Builder)) {
-    $Builder = Join-Path $desktop 'AutomateWebBuilder'
+    $Builder = Join-Path $desktop 'automate-builder'
 }
 if (!(Test-Path -LiteralPath $Builder -PathType Container)) {
-    throw "AutomateWebBuilder repository not found: $Builder"
+    throw "automate-builder repository not found: $Builder"
 }
 if ([string]::IsNullOrWhiteSpace($InputFlow)) {
     foreach ($folder in @($desktop, $PSScriptRoot)) {

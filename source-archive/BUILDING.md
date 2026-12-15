@@ -3,7 +3,7 @@
 ## Requirements
 
 - Windows PowerShell 7 (`pwsh`), Node.js and npm.
-- Separate local checkout of [AutomateWebBuilder](https://github.com/SMUsamaShah/AutomateWebBuilder), matching recorded commit `140979dca519196a8d04ced7dfa206d123aeb81d`.
+- Local checkout of [automate-builder](https://github.com/iamthelara/automate-builder), installed using its current README.
 - Install that project's dependencies in its own directory, e.g. `npm install`; `node_modules\.bin\tsx.cmd` must exist.
 - **Native** Automate `.flo` input from the appropriate prior version. JSON exported graphs are not interchangeable with native FLO files.
 
@@ -25,7 +25,7 @@ The stable v3.7.0 `.flo` is already in the other repository and does not need re
 pwsh -NoProfile -ExecutionPolicy Bypass -File .\release-builder\Run_SmartOrganizer_v3_7_0_FINAL.ps1 -InputFlow 'C:\path\SmartOrganizer-v3_6_11-PRESET-TYPE-FIX-TEST.flo'
 ```
 
-Do not put this release-builder command in a directory already containing its output filenames, because it deliberately refuses to overwrite them. A real compatible AutomateWebBuilder installation is required; passing a synthetic/mock JSON model is not a native verification.
+Do not put this release-builder command in a directory already containing its output filenames, because it deliberately refuses to overwrite them. A compatible local automate-builder installation is required; passing a synthetic/mock JSON model is not a native verification.
 
 ## Authentication and licensing
 

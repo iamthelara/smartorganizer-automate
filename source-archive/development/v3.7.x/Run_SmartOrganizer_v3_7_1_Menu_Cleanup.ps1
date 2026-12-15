@@ -7,10 +7,10 @@ param(
 $ErrorActionPreference = 'Stop'
 $desktop = Join-Path $env:USERPROFILE 'Desktop'
 if ([string]::IsNullOrWhiteSpace($Builder)) {
-    $Builder = Join-Path $desktop 'AutomateWebBuilder'
+    $Builder = Join-Path $desktop 'automate-builder'
 }
 if (!(Test-Path -LiteralPath $Builder -PathType Container)) {
-    throw "AutomateWebBuilder directory not found: $Builder"
+    throw "automate-builder directory not found: $Builder"
 }
 if ([string]::IsNullOrWhiteSpace($InputFlow)) {
     foreach ($dir in @($desktop, $PSScriptRoot)) {
@@ -35,7 +35,7 @@ if (!(Test-Path -LiteralPath $src -PathType Leaf)) {
 }
 $tsx = Join-Path $Builder 'node_modules\.bin\tsx.cmd'
 if (!(Test-Path -LiteralPath $tsx -PathType Leaf)) {
-    throw "Missing tsx.cmd in AutomateWebBuilder: $tsx"
+    throw "Missing tsx.cmd in automate-builder: $tsx"
 }
 $dst = Join-Path $Builder 'SmartOrganizer_v3_7_1_Remove_Tools_Menu.ts'
 $log = Join-Path $desktop 'SmartOrganizer-v3_7_1-Menu-Cleanup-Log.txt'

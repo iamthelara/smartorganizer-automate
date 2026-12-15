@@ -16,7 +16,7 @@ INSTALL
 1. Put SmartOrganizer_v3_6_2_Immediate_File_Checks_Package.zip in Downloads.
 2. Extract it, and run this file in PowerShell 7:
    pwsh -NoProfile -ExecutionPolicy Bypass -File "$env:USERPROFILE\Desktop\SmartOrganizer-v3_6_2\Run_SmartOrganizer_v3_6_2.ps1"
-3. It expects the existing v3.6.1 FLO on Desktop, and AutomateWebBuilder on Desktop.
+3. It expects the existing v3.6.1 FLO on Desktop, and automate-builder on Desktop.
 4. The generated output is:
    Desktop\SmartOrganizer-v3_6_2-IMMEDIATE-CHECKS-TEST.flo
 

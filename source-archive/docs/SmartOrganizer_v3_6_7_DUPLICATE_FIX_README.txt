@@ -21,7 +21,7 @@ are modified. Input is never overwritten. Reversing the 3 edits must
 reproduce the original native .flo byte-for-byte or the builder refuses to save.
 
 REQUIREMENTS
-Windows PowerShell 7; existing Desktop/AutomateWebBuilder; the already
+Windows PowerShell 7; existing Desktop/automate-builder; the already
 built v3.6.5 or v3.6.6 .flo on Desktop. v3.6.4 is also supported.
 
 STEPS

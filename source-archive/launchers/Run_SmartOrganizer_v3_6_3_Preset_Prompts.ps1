@@ -1,6 +1,6 @@
 # v3.6.3 preset-prompt upgrade.
 # Extract ZIP anywhere, then run this file in PowerShell 7.
-# Requires Desktop\AutomateWebBuilder and Desktop\v3.6.2 native .flo.
+# Requires Desktop\automate-builder and Desktop\v3.6.2 native .flo.
 [CmdletBinding()]
 param(
     [string]$InputFlow = '',
@@ -8,7 +8,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 if ([string]::IsNullOrWhiteSpace($Repository)) {
-    $Repository = Join-Path $env:USERPROFILE 'Desktop\AutomateWebBuilder'
+    $Repository = Join-Path $env:USERPROFILE 'Desktop\automate-builder'
 }
 if ([string]::IsNullOrWhiteSpace($InputFlow)) {
     $candidates = @(
@@ -25,7 +25,7 @@ if ([string]::IsNullOrWhiteSpace($InputFlow) -or
 }
 $InputFlow = (Resolve-Path -LiteralPath $InputFlow).Path
 if (!(Test-Path -LiteralPath $Repository -PathType Container)) {
-    throw "AutomateWebBuilder not found: $Repository"
+    throw "automate-builder not found: $Repository"
 }
 $tsSource = Join-Path $PSScriptRoot 'SmartOrganizer_v3_6_3_Preset_Prompts.ts'
 if (!(Test-Path -LiteralPath $tsSource -PathType Leaf)) {

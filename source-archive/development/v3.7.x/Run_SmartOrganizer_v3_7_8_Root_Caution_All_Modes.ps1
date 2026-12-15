@@ -6,10 +6,10 @@ param([string]$InputFlow = '', [string]$Builder = '')
 $ErrorActionPreference = 'Stop'
 $desktop = [Environment]::GetFolderPath('Desktop')
 if ([string]::IsNullOrWhiteSpace($Builder)) {
-    $Builder = Join-Path $desktop 'AutomateWebBuilder'
+    $Builder = Join-Path $desktop 'automate-builder'
 }
 if (!(Test-Path -LiteralPath (Join-Path $Builder '.git'))) {
-    throw "AutomateWebBuilder not found: $Builder"
+    throw "automate-builder not found: $Builder"
 }
 $tsx = Join-Path $Builder 'node_modules\tsx\dist\cli.mjs'
 if (!(Test-Path -LiteralPath $tsx -PathType Leaf)) {

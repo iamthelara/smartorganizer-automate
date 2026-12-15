@@ -39,11 +39,11 @@ SmartOrganizer is a native LlamaLab [Automate](https://llamalab.com/automate/) f
 
 - `release/` — named stable FLO binaries and release manifests.
 - `development/flows/` — previous experimental FLO binaries, where available; **do not use for important files**.
-- `source-archive/` — original SmartOrganizer patch scripts, historical launchers, documentation and builder-stage code, migrated byte-for-byte from the former development repository.
+- `source-archive/` — original SmartOrganizer patch scripts, historical launchers, documentation and builder-stage code, preserved from the former development repository, with local-toolkit path updates.
 - `CHANGELOG.md` — project changes.
 - `DEVELOPMENT-VERSIONS.md` — information about previous development builds.
 
-The separate **Automate Builder** repository is only for Windows compatibility tooling for the upstream parser. It does not host SmartOrganizer project files.
+The separate [Automate Builder](https://github.com/iamthelara/automate-builder) repository contains the complete local native codec, CLI toolkit and Windows desktop viewer. It does not host SmartOrganizer project files.
 
 ## Safety and validation
 
@@ -51,6 +51,6 @@ The v3.7.9 binary has been checked for the native `LAFl` signature, exact size, 
 
 ## Credits
 
-Native FLO tooling: [SMUsamaShah/AutomateWebBuilder](https://github.com/SMUsamaShah/AutomateWebBuilder). SmartOrganizer is an independent project and does not claim ownership of the upstream builder.
+Native FLO tooling: [iamthelara/automate-builder](https://github.com/iamthelara/automate-builder). Original toolchain attribution is in its credits and license.
 
 Public source visibility does not automatically grant a reuse license.

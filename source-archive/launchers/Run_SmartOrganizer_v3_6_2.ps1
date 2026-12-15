@@ -2,7 +2,7 @@
 [CmdletBinding()]
 param(
   [string]$InputFlow = (Join-Path -Path $env:USERPROFILE -ChildPath 'Desktop\SmartOrganizer-v3_6_1-NONBLOCKING-TEST.flo'),
-  [string]$Repository = (Join-Path -Path $env:USERPROFILE -ChildPath 'Desktop\AutomateWebBuilder')
+  [string]$Repository = (Join-Path -Path $env:USERPROFILE -ChildPath 'Desktop\automate-builder')
 )
 $ErrorActionPreference = 'Stop'
 $source = Join-Path -Path $PSScriptRoot -ChildPath 'SmartOrganizer_v3_6_2_ImmediateFileChecks.ts'
@@ -14,7 +14,7 @@ $log = Join-Path -Path $outputParent -ChildPath 'SmartOrganizer-v3_6_2-build-log
 if (-not (Test-Path -LiteralPath $source -PathType Leaf)) { throw "Patch missing: $source" }
 if ((Get-Item -LiteralPath $source).Length -lt 4000) { throw 'Patch unexpectedly small or incomplete.' }
 if (-not (Test-Path -LiteralPath $InputFlow -PathType Leaf)) { throw "Input v3.6.1 FLO missing: $InputFlow" }
-if (-not (Test-Path -LiteralPath $Repository -PathType Container)) { throw "AutomateWebBuilder missing: $Repository" }
+if (-not (Test-Path -LiteralPath $Repository -PathType Container)) { throw "automate-builder missing: $Repository" }
 if (-not (Test-Path -LiteralPath $tsx -PathType Leaf)) { throw "tsx missing: $tsx" }
 if (Test-Path -LiteralPath $output) { throw "Refusing to overwrite existing output: $output" }
 Copy-Item -LiteralPath $source -Destination $target -Force

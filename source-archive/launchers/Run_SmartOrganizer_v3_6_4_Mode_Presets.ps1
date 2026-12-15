@@ -1,6 +1,6 @@
 # SmartOrganizer v3.6.4: category-specific saved-preset folders.
 # Run this script from the extracted ZIP folder with PowerShell 7.
-# Requires native v3.6.2 baseline and AutomateWebBuilder on Desktop.
+# Requires native v3.6.2 baseline and automate-builder on Desktop.
 [CmdletBinding()]
 param(
     [string]$InputFlow = '',
@@ -8,7 +8,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 if ([string]::IsNullOrWhiteSpace($BuilderFolder)) {
-    $BuilderFolder = Join-Path $env:USERPROFILE 'Desktop\AutomateWebBuilder'
+    $BuilderFolder = Join-Path $env:USERPROFILE 'Desktop\automate-builder'
 }
 if ([string]::IsNullOrWhiteSpace($InputFlow)) {
     $candidates = @(
@@ -25,7 +25,7 @@ if ([string]::IsNullOrWhiteSpace($InputFlow) -or
 }
 $InputFlow = (Resolve-Path -LiteralPath $InputFlow).Path
 if (!(Test-Path -LiteralPath $BuilderFolder -PathType Container)) {
-    throw "Cannot locate AutomateWebBuilder: $BuilderFolder"
+    throw "Cannot locate automate-builder: $BuilderFolder"
 }
 $sourceTs = Join-Path $PSScriptRoot 'SmartOrganizer_v3_6_4_Mode_Presets.ts'
 if (!(Test-Path -LiteralPath $sourceTs -PathType Leaf)) {

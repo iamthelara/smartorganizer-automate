@@ -1,7 +1,7 @@
 # SmartOrganizer v3.6.8 — Static Validation Report
 
 **Source:** `SmartOrganizer-v3_6_8-SHA256-DIAGNOSTICS-TEST.json` (uploaded December 13, 2026).
-**Scope:** Static inspection of the AutomateWebBuilder JSON export, not Android execution or a native `.flo` parser/linter run.
+**Scope:** Static inspection of the automate-builder JSON export, not Android execution or a native `.flo` parser/linter run.
 
 ## Overall verdict
 

@@ -6,14 +6,14 @@ param([string]$InputFlow = '', [string]$Builder = '')
 $ErrorActionPreference = 'Stop'
 $desktop = [Environment]::GetFolderPath('Desktop')
 if ([string]::IsNullOrWhiteSpace($Builder)) {
-    $Builder = Join-Path $desktop 'AutomateWebBuilder'
+    $Builder = Join-Path $desktop 'automate-builder'
 }
 if (!(Test-Path -LiteralPath (Join-Path $Builder '.git'))) {
-    throw "AutomateWebBuilder is missing: $Builder"
+    throw "automate-builder is missing: $Builder"
 }
 $tsx = Join-Path $Builder 'node_modules\tsx\dist\cli.mjs'
 if (!(Test-Path -LiteralPath $tsx -PathType Leaf)) {
-    throw "tsx runner is missing: $tsx. Run npm ci in AutomateWebBuilder."
+    throw "tsx runner is missing: $tsx. Run npm ci in automate-builder."
 }
 $node = (Get-Command node -ErrorAction Stop).Source
 if ([string]::IsNullOrWhiteSpace($InputFlow)) {

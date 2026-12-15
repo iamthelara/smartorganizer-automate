@@ -4,6 +4,6 @@ The supplied 13 December 2026 development review ZIP contained 36 `.ts` scripts 
 
 Where the source contained a local account name in Windows command examples, public copies of **comments only** use `YOUR_USERNAME`. No executable statements were intentionally altered.
 
-The user's unmodified upstream AutomateWebBuilder checkout was recorded at commit `140979dca519196a8d04ced7dfa206d123aeb81d`. Its source is not redistributed here.
+The original native codec revision and its copyright are recorded in the local toolkit's CREDITS.md. The original archive snapshot is retained in Git history. Current launcher paths point to the local toolkit.
 
 **Limitations:** These archives represent historical patch source, not a guaranteed from-scratch build, original Git commit history, or proof that historical versions pass validation. More than one experimental patch can target incompatible intermediate baselines.
